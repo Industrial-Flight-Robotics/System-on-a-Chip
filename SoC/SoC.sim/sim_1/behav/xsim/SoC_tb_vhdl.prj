@@ -1,0 +1,11 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../SoC.srcs/sources_1/imports/src/T80-master/T80_Pack.vhd" \
+"../../../../SoC.srcs/sources_1/imports/src/T80-master/T80.vhd" \
+"../../../../SoC.srcs/sources_1/imports/src/T80-master/T80_ALU.vhd" \
+"../../../../SoC.srcs/sources_1/imports/src/T80-master/T80_MCode.vhd" \
+"../../../../SoC.srcs/sources_1/imports/src/T80-master/T80_Reg.vhd" \
+"../../../../SoC.srcs/sources_1/imports/src/T80-master/T80se.vhd" \
+
+# Do not sort compile order
+nosort

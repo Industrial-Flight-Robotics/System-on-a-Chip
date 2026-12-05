@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Sun Nov 29 18:02:15 2026
+# Process ID: 16504
+# Current directory: C:/fpga/System_on_Chip/System_on_Chip.runs/synth_1
+# Command line: vivado.exe -log T80se.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source T80se.tcl
+# Log file: C:/fpga/System_on_Chip/System_on_Chip.runs/synth_1/T80se.vds
+# Journal file: C:/fpga/System_on_Chip/System_on_Chip.runs/synth_1\vivado.jou
+# Running On        :unicron
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :26300
+# Processor Detail  :Intel(R) Core(TM) i3-N305
+# CPU Frequency     :1805 MHz
+# CPU Physical cores:8
+# CPU Logical cores :8
+# Host memory       :16816 MB
+# Swap memory       :13421 MB
+# Total Virtual     :30238 MB
+# Available Virtual :13241 MB
+#-----------------------------------------------------------
+source T80se.tcl -notrace

@@ -1,0 +1,27 @@
+Vivado Simulator v2024.1
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2024.1/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot SoC_tb_behav xil_defaultlib.SoC_tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling package xil_defaultlib.t80_pack
+Compiling package ieee.std_logic_arith
+Compiling package ieee.std_logic_unsigned
+Compiling architecture rtl of entity xil_defaultlib.T80_MCode [t80_mcode_default]
+Compiling architecture rtl of entity xil_defaultlib.T80_ALU [t80_alu_default]
+Compiling architecture rtl of entity xil_defaultlib.T80_Reg [t80_reg_default]
+Compiling architecture rtl of entity xil_defaultlib.T80 [\T80(iowait=1)\]
+Compiling architecture rtl of entity xil_defaultlib.T80se [\T80se(t2write=1)\]
+Compiling module xil_defaultlib.SoC
+Compiling module xil_defaultlib.SoC_tb
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot SoC_tb_behav

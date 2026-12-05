@@ -1,0 +1,13 @@
+0.7
+2020.2
+May 22 2024
+19:03:11
+C:/fpga/SoC/SoC.sim/sim_1/behav/xsim/glbl.v,1708598507,verilog,,,,glbl,,,,,,,,
+C:/fpga/SoC/SoC.srcs/sources_1/imports/src/SoC.v,1796476058,verilog,,C:/fpga/SoC/SoC.srcs/sources_1/imports/src/SoC_tb.v,,SoC,,,,,,,,
+C:/fpga/SoC/SoC.srcs/sources_1/imports/src/SoC_tb.v,1796035642,verilog,,,,SoC_tb,,,,,,,,
+C:/fpga/SoC/SoC.srcs/sources_1/imports/src/T80-master/T80.vhd,1795989304,vhdl,,,,t80,,,,,,,,
+C:/fpga/SoC/SoC.srcs/sources_1/imports/src/T80-master/T80_ALU.vhd,1795989304,vhdl,,,,t80_alu,,,,,,,,
+C:/fpga/SoC/SoC.srcs/sources_1/imports/src/T80-master/T80_MCode.vhd,1795989304,vhdl,,,,t80_mcode,,,,,,,,
+C:/fpga/SoC/SoC.srcs/sources_1/imports/src/T80-master/T80_Pack.vhd,1795989305,vhdl,C:/fpga/SoC/SoC.srcs/sources_1/imports/src/T80-master/T80.vhd;C:/fpga/SoC/SoC.srcs/sources_1/imports/src/T80-master/T80_MCode.vhd;C:/fpga/SoC/SoC.srcs/sources_1/imports/src/T80-master/T80se.vhd,,,t80_pack,,,,,,,,
+C:/fpga/SoC/SoC.srcs/sources_1/imports/src/T80-master/T80_Reg.vhd,1795989305,vhdl,,,,t80_reg,,,,,,,,
+C:/fpga/SoC/SoC.srcs/sources_1/imports/src/T80-master/T80se.vhd,1795989305,vhdl,,,,t80se,,,,,,,,

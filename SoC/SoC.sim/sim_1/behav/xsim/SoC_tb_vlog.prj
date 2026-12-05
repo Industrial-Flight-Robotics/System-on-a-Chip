@@ -1,0 +1,10 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../SoC.srcs/sources_1/imports/src/SoC.v" \
+"../../../../SoC.srcs/sources_1/imports/src/SoC_tb.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
